@@ -12,7 +12,7 @@
 
 ## 📖 專案簡介 / Project Overview
 
-**Chronos Pro** 是一款專為競賽、辯論或競技場場景設計的高級雙團隊計時控制器。它採用現代工業風與未來科技感的介面設計，為「Dual Arena」雙方對壘提供精確、即時且具備視覺震撼力的計時體驗。
+**Chronos Pro** 一款專為競賽、辯論或競技場場景設計的高級雙團隊計時控制器。它採用現代工業風與未來科技感的介面設計，為「Dual Arena」雙方對壘提供精確、即時且具備視覺震撼力的計時體驗。
 
 **Chronos Pro** is a premium dual-team timer controller designed for competitions, debates, or arena scenarios. Featuring a modern industrial and futuristic UI, it provides precise, real-time, and visually stunning timing for "Dual Arena" confrontations.
 
